@@ -19,3 +19,10 @@ July 13 offer version: 6–12 months. Learning credits, certifications, mentorsh
 - Sales_Intern_Offer_Anonymized.pdf and Operations_Intern_Offer_Anonymized.pdf: located; binary upload pending.
 
 Privacy: do not publish original signed offers, intern names, personal contact information, signatures, payslips or individual salary amounts.
+
+
+## Sales Intern — LinkedIn recruitment listing
+
+- [Associate Business Technology Sales Intern — LinkedIn Hiring](https://www.linkedin.com/hiring/jobs/4426294440/detail/)
+- LinkedIn job ID: `4426294440`
+- Historical listing reference supplied by the founder; recruiter access may be required.
