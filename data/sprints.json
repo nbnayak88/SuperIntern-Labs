@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Central Hub And Design System",
+    "status": "verification-pending"
+  },
+  {
+    "id": 2,
+    "name": "Assignment Marketplace And Rate Card",
+    "status": "planned"
+  },
+  {
+    "id": 3,
+    "name": "Lead Generation And Qualification",
+    "status": "planned"
+  },
+  {
+    "id": 4,
+    "name": "Membership And Corporate Sales",
+    "status": "planned"
+  },
+  {
+    "id": 5,
+    "name": "Sales Funnel And Revenue Intelligence",
+    "status": "planned"
+  },
+  {
+    "id": 6,
+    "name": "Digital Content Production",
+    "status": "planned"
+  },
+  {
+    "id": 7,
+    "name": "Learning And Knowledge Operations",
+    "status": "planned"
+  },
+  {
+    "id": 8,
+    "name": "Technology And Community Operations",
+    "status": "planned"
+  },
+  {
+    "id": 9,
+    "name": "Quality And Productivity",
+    "status": "planned"
+  },
+  {
+    "id": 10,
+    "name": "Earnings Wallet And AI Productivity",
+    "status": "planned"
+  },
+  {
+    "id": 11,
+    "name": "Success Passport And Career Growth",
+    "status": "planned"
+  },
+  {
+    "id": 12,
+    "name": "Integrated QA And Private Management Architecture",
+    "status": "planned"
+  }
+]
