@@ -1,0 +1,244 @@
+{
+  "version": "1.0",
+  "currency": "INR",
+  "payment": "Weekly option for accepted deliverables; no fixed working days",
+  "rates": [
+    {
+      "id": "O01-1",
+      "calculator": "O01",
+      "unit": "video",
+      "minMinutes": 15,
+      "maxMinutes": 20,
+      "rate": 25,
+      "status": "approved"
+    },
+    {
+      "id": "O01-2",
+      "calculator": "O01",
+      "unit": "video",
+      "minMinutes": 30,
+      "maxMinutes": 35,
+      "rate": 50,
+      "status": "approved"
+    },
+    {
+      "id": "O01-3",
+      "calculator": "O01",
+      "unit": "video",
+      "minMinutes": 60,
+      "maxMinutes": 60,
+      "rate": 100,
+      "status": "approved"
+    },
+    {
+      "id": "S01",
+      "calculator": "S01",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "S02",
+      "calculator": "S02",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "S03",
+      "calculator": "S03",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "S04",
+      "calculator": "S04",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "S05",
+      "calculator": "S05",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "S06",
+      "calculator": "S06",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "S07",
+      "calculator": "S07",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "S08",
+      "calculator": "S08",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "S09",
+      "calculator": "S09",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "S10",
+      "calculator": "S10",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "S11",
+      "calculator": "S11",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "S12",
+      "calculator": "S12",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "O02",
+      "calculator": "O02",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "O03",
+      "calculator": "O03",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "O04",
+      "calculator": "O04",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "O05",
+      "calculator": "O05",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "O06",
+      "calculator": "O06",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "O07",
+      "calculator": "O07",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "O08",
+      "calculator": "O08",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "O09",
+      "calculator": "O09",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "O10",
+      "calculator": "O10",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "O11",
+      "calculator": "O11",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "O12",
+      "calculator": "O12",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "P01",
+      "calculator": "P01",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "P02",
+      "calculator": "P02",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "P03",
+      "calculator": "P03",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "P04",
+      "calculator": "P04",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "P05",
+      "calculator": "P05",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "P06",
+      "calculator": "P06",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "P07",
+      "calculator": "P07",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "P08",
+      "calculator": "P08",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "P09",
+      "calculator": "P09",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "P10",
+      "calculator": "P10",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "P11",
+      "calculator": "P11",
+      "rate": null,
+      "status": "draft"
+    },
+    {
+      "id": "P12",
+      "calculator": "P12",
+      "rate": null,
+      "status": "draft"
+    }
+  ]
+}
