@@ -1,0 +1,290 @@
+[
+  {
+    "id": "S01",
+    "name": "Lead Research",
+    "category": "Sales",
+    "sprint": 3,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "S02",
+    "name": "Lead Qualification",
+    "category": "Sales",
+    "sprint": 3,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "S03",
+    "name": "Appointment Booking",
+    "category": "Sales",
+    "sprint": 3,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "S04",
+    "name": "Sales Conversion",
+    "category": "Sales",
+    "sprint": 4,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "S05",
+    "name": "Membership Sales",
+    "category": "Sales",
+    "sprint": 4,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "S06",
+    "name": "Corporate Partnership",
+    "category": "Sales",
+    "sprint": 4,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "S07",
+    "name": "Bootcamp Enrollment",
+    "category": "Sales",
+    "sprint": 4,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "S08",
+    "name": "Webinar Registration",
+    "category": "Sales",
+    "sprint": 3,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "S09",
+    "name": "Referral Partner",
+    "category": "Sales",
+    "sprint": 4,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "S10",
+    "name": "Customer Renewal",
+    "category": "Sales",
+    "sprint": 4,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "S11",
+    "name": "Upselling And Cross-Selling",
+    "category": "Sales",
+    "sprint": 4,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "S12",
+    "name": "Sales Funnel Profitability",
+    "category": "Sales",
+    "sprint": 5,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "O01",
+    "name": "Video Editing",
+    "category": "Operations",
+    "sprint": 6,
+    "status": "existing",
+    "url": "video-editing/"
+  },
+  {
+    "id": "O02",
+    "name": "Thumbnail Design",
+    "category": "Operations",
+    "sprint": 6,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "O03",
+    "name": "Short Video Repurposing",
+    "category": "Operations",
+    "sprint": 6,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "O04",
+    "name": "Transcript Quality",
+    "category": "Operations",
+    "sprint": 6,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "O05",
+    "name": "Learning Pack Creation",
+    "category": "Operations",
+    "sprint": 7,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "O06",
+    "name": "Assessment Creation",
+    "category": "Operations",
+    "sprint": 7,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "O07",
+    "name": "Case Study Development",
+    "category": "Operations",
+    "sprint": 7,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "O08",
+    "name": "GitHub Page Publishing",
+    "category": "Operations",
+    "sprint": 8,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "O09",
+    "name": "Website QA",
+    "category": "Operations",
+    "sprint": 8,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "O10",
+    "name": "Learning Content Curation",
+    "category": "Operations",
+    "sprint": 7,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "O11",
+    "name": "CRM And Data Operations",
+    "category": "Operations",
+    "sprint": 8,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "O12",
+    "name": "Community And Event Operations",
+    "category": "Operations",
+    "sprint": 8,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "P01",
+    "name": "Quality Acceptance",
+    "category": "Performance",
+    "sprint": 9,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "P02",
+    "name": "First-Pass Yield",
+    "category": "Performance",
+    "sprint": 9,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "P03",
+    "name": "Rework Cost",
+    "category": "Performance",
+    "sprint": 9,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "P04",
+    "name": "SLA Compliance",
+    "category": "Performance",
+    "sprint": 9,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "P05",
+    "name": "Productivity",
+    "category": "Performance",
+    "sprint": 10,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "P06",
+    "name": "Effective Hourly Earnings",
+    "category": "Performance",
+    "sprint": 10,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "P07",
+    "name": "Weekly Payment Reconciliation",
+    "category": "Performance",
+    "sprint": 10,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "P08",
+    "name": "Performance Incentives",
+    "category": "Performance",
+    "sprint": 10,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "P09",
+    "name": "AI Productivity Multiplier",
+    "category": "Performance",
+    "sprint": 10,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "P10",
+    "name": "Skill Readiness",
+    "category": "Performance",
+    "sprint": 9,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "P11",
+    "name": "Assignment Contribution",
+    "category": "Performance",
+    "sprint": 11,
+    "status": "planned",
+    "url": null
+  },
+  {
+    "id": "P12",
+    "name": "Intern-To-Fellow Readiness",
+    "category": "Performance",
+    "sprint": 11,
+    "status": "planned",
+    "url": null
+  }
+]
